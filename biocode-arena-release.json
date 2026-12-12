@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "94080412f68fc1b2ec25a3f33abf50f143fd989529193e2a0311c44ce0bc4c03",
+  "bench": "binning",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.177.3",
+    "context": "none",
+    "development_id": "20261211T183452008841_binning_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "cc1cc3b8307dcf77f3ff20cd5cac6b9f2532d9476a67a19ab12d83b7bde4366f",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "2a6bdeae7704d2c631f17e8c0dc5ac67dc4a7dc9721a37346c06522b41107f81",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "ShoalKmer"
+}
